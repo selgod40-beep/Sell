@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Website Saya</title>
+    <style>
+      body {
+        background-color: #f2f2f2;
+      }
+      h1 {
+        color: #00698f;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Selama datang di website saya!</h1>
+    <p>Ini adalah website saya yang pertama.</p>
+    <button onclick="alert('Halo!')">Klik saya!</button>
+    <script>
+      console.log('
